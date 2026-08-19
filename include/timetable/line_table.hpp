@@ -33,10 +33,15 @@ class LineTable
         StopTable::const_iterator_range const stop_range;
         DurationTable::const_iterator_range const duration_range;
         date::Time const departure;
+        std::size_t const trip_index;
     };
 
     // give access to the next departure of the given line
     boost::optional<Trip> get(StopID const stop, date::Time const departure) const;
+    boost::optional<Trip>
+    get(StopID const stop, date::Time const departure, std::size_t trip_index) const;
+
+    std::size_t trip_count() const;
 
     using stop_iterator = StopTable::const_iterator;
     using stop_iterator_range = StopTable::const_iterator_range;

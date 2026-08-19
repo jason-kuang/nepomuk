@@ -46,6 +46,7 @@ class DepartureTable
     const_iterator_range list(date::Time starting_at) const;
 
   private:
+    friend class LineTable;
     std::vector<Departure> departures;
 };
 

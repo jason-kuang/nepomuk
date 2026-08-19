@@ -17,3 +17,4 @@ set(navigationINCLUDES
 
 add_unit_test(navigation_timetable timetable.cc "${navigationLIBS}" "${navigationINCLUDES}")
 add_unit_test(navigation_dijkstra dijkstra.cc "${navigationLIBS}" "${navigationINCLUDES}")
+add_unit_test(navigation_generalized_cost generalized_cost.cc "${navigationLIBS}" "${navigationINCLUDES}")
