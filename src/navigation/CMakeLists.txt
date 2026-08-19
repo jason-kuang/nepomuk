@@ -6,6 +6,7 @@ SET(navigation_SOURCES
     leg.cpp
     route.cpp
     routing_algorithm.cpp
+    algorithm/generalized_cost.cpp
     algorithm/timetable.cpp
     algorithm/timetable_dijkstra.cpp)
 
